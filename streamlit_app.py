@@ -98,7 +98,7 @@ with tab1:
                        (confusion_matrix(y_test, (y_prob >= t).astype(int)).ravel()[1] * cost_fp)) for t in t_range]
             fig2, ax2 = plt.subplots(figsize=(5.5, 3.6))
             ax2.plot(t_range, losses, color='#2980b9', linewidth=2, label='Estimated Loss (₹)')
-            ax2.scatter([custom_thresh], [total_loss], color='#e74c3c', s=90, zorder=5, label=f'Selected ({custom_threshold:.2f})')
+            ax2.scatter([custom_thresh], [total_loss], color='#e74c3c', s=90, zorder=5, label=f'Selected ({custom_thresh:.2f})')
             ax2.axvline(custom_thresh, color='#e74c3c', linestyle='--', alpha=0.6)
             ax2.set_title("Threshold vs Financial Loss Curve", fontsize=10, fontweight='bold')
             ax2.set_xlabel("Decision Threshold")
